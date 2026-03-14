@@ -1,43 +1,43 @@
 {
-  "hash": "f5471b0e",
+  "hash": "844886ad",
   "configHash": "6c860c68",
-  "lockfileHash": "d5015a39",
-  "browserHash": "8dbd0a7c",
+  "lockfileHash": "627cf9a7",
+  "browserHash": "140c8e3c",
   "optimized": {
     "react": {
       "src": "../../react/index.js",
       "file": "react.js",
-      "fileHash": "9bcdaed4",
+      "fileHash": "1a5eb38a",
       "needsInterop": true
     },
     "react-dom": {
       "src": "../../react-dom/index.js",
       "file": "react-dom.js",
-      "fileHash": "e054d9de",
+      "fileHash": "adc81b29",
       "needsInterop": true
     },
     "react/jsx-dev-runtime": {
       "src": "../../react/jsx-dev-runtime.js",
       "file": "react_jsx-dev-runtime.js",
-      "fileHash": "08c7a6ef",
+      "fileHash": "78b2cb42",
       "needsInterop": true
     },
     "react/jsx-runtime": {
       "src": "../../react/jsx-runtime.js",
       "file": "react_jsx-runtime.js",
-      "fileHash": "bd8ccedd",
+      "fileHash": "029fc8e7",
       "needsInterop": true
     },
     "react-dom/client": {
       "src": "../../react-dom/client.js",
       "file": "react-dom_client.js",
-      "fileHash": "4309911d",
+      "fileHash": "839bfefa",
       "needsInterop": true
     },
     "react-router-dom": {
       "src": "../../react-router-dom/dist/index.js",
       "file": "react-router-dom.js",
-      "fileHash": "0b440218",
+      "fileHash": "192e31b0",
       "needsInterop": false
     }
   },
